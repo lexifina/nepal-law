@@ -322,3 +322,5 @@ Constitution · 1 versions, from 2020-06-18 (latest in force: 2020-06-18) · <ht
 | Schedule-7 | [schedule-07.md](schedule-07.md) | 0 |  |
 | Schedule-8 | [schedule-08.md](schedule-08.md) | 0 |  |
 | Schedule-9 | [schedule-09.md](schedule-09.md) | 0 |  |
+
+- `notes.json`: the official notes of the Law Commission edition (cover list of amendments, amendment footnotes), written by `tools/constitution/notes.py`.
