@@ -3,5 +3,10 @@
   "reason": "section 1(2) leaves commencement to a Nepal Gazette notice and the cover lists no amendments; no reliable in-force day",
   "withdrawn_from": "a45ee71f44cbfe9008254c0ef9b44e28bb3fdd82",
   "source": "https://web.archive.org/web/20240329042559/https://www.lawcommission.gov.np/en/wp-content/uploads/2018/10/nepal-tourism-board-act-2053-1997.pdf"
+ },
+ "tourism-act-2035-1978": {
+  "reason": "the English cover names a fourth amendment, Some Nepal Laws Amendment Act, 2063, without a date, and the Law Commission Nepali cover lists no 2063 amendment to the Act, so the day this text took effect cannot be read",
+  "withdrawn_from": "be0e204c0134be3572a9f7e92798192bdc2d4376",
+  "source": "https://web.archive.org/web/20220520231027/https://www.lawcommission.gov.np/en/wp-content/uploads/2018/10/tourism-act-2035-1978.pdf"
  }
 }
