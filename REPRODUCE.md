@@ -309,3 +309,7 @@ Model use at data-build time:
 - Claude Code wrote the parser and matched English file names to the Nepali index by hand; it did not write or alter any legal text.
 - Claude Code wrote the parser and matched English file names to the Nepali index by hand; it did not write or alter any legal text.
 - Claude Code wrote the parser and matched English file names to the Nepali index by hand; it did not write or alter any legal text.
+
+## Nepali texts (2026-11-27)
+
+82 acts in Nepali (data/paths.json, ids `ne-*`) were appended after the English build, one commit each, by `scripts/nepal-law/np2/` in the Lexifina workspace: `lc_crawl.py` (Law Commission categories, Crawl-delay 10 kept), `kalimati.py` (glyph-id reader: Kalimati 1.20 cmap + GSUB, legacy Preeti keys from `legacy_map.json`, each checked on a rendered sample), `np_parse.py` (sections, cover dates, gate), `np_build.py` (dating) and `np_commit.py` (append-only commits). `validate.py` measures decoded words against a lexicon of 400 Nepal Kanoon Patrika decisions. No OCR; no AI model wrote or corrected legal text.
