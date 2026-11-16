@@ -305,3 +305,7 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - Text comes straight from the PDF text layer.
+
+## Nepali texts (2026-11-27)
+
+82 acts in Nepali (data/paths.json, ids `ne-*`) were appended after the English build, one commit each, by `scripts/nepal-law/np2/`: `lc_crawl.py` (Law Commission categories), `kalimati.py` (glyph-id reader: Kalimati 1.20 cmap + GSUB, legacy Preeti keys from `legacy_map.json`, each checked on a rendered sample), `np_parse.py` (sections, cover dates, gate), `np_build.py` (dating) and `np_commit.py` (append-only commits). `validate.py` measures decoded words against a lexicon of 400 Nepal Kanoon Patrika decisions.
