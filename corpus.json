@@ -1,0 +1,17 @@
+{
+ "corpus": "np/national/acts",
+ "path": "nepal/national/acts",
+ "acts": 224,
+ "future_branch": "future",
+ "publisher": "Nepal Law Commission (lawcommission.gov.np)",
+ "name": "Nepal",
+ "code": "NP",
+ "language": "ne",
+ "coverage": "224 acts, 224 dated versions from 1956-09-06 to 2024-09-01; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "1956-09-06",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: Nepal Law Commission (lawcommission.gov.np).",
+ "in_force_trailer": "In-force"
+}
