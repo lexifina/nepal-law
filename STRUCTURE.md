@@ -9,12 +9,17 @@ text, in folders named in Nepali) and its official English translation (in folde
 | `संहिता/<नाम>/` | The 2017 codes in Nepali, e.g. `संहिता/मुलुकी-अपराध-संहिता/` (Criminal Code), `संहिता/मुलुकी-देवानी-संहिता/` (Civil Code) and the two procedure codes |
 | `ऐन/<B.S. year>/<act no.>-<नाम>/` | Every other Act in Nepali, by the Bikram Sambat year and number it was passed under (सम्वत् २०७४ सालको ऐन नं. ३६ is `ऐन/2074/36-...`) |
 | `constitution/constitution/` | The Constitution in English |
-| `<english-name>/<A.D. year>/<B.S. year>/` | An Act in English, e.g. `labour-act/2017/2074/`; `data/paths.json` maps each act id to its folder |
+| `act/<A.D. year>/<english-name>/` | An Act in English, by the Gregorian year in the Law Commission's name for it, e.g. `act/2017/labour-act/` (the Labour Act, 2017 (2074)); `data/paths.json` maps each act id to its folder |
 
 Each act folder holds one file per section (`sec-001.md` is दफा १ or Section 1; `sec-146-a.md` is दफा १४६क or
 Section 146A), `preamble.md` and, where the Act has them, its schedules in one file (`schedules.md`). Years and
 numbers in folder names use ASCII digits so they sort and can be typed; the law text keeps the publisher's digits.
 No folder holds more than 1,000 entries.
+
+On 2026-12-17 the 217 English Acts that sat at the top level (`labour-act/`, `civil-service-act/1993/2049/`) moved
+into `act/<A.D. year>/<english-name>/`, beside the six already there; the Regional Development Plans (Implementation)
+Act, whose name gives the years 2013 and 2056, is in `act/bs-2013/`. The move is pure renames; history before it is
+under the old folders, and `tools/on.py` reads an act by its id under both.
 
 ## Dates
 
