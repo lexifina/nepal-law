@@ -13,7 +13,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **What is in it now:** in the official Nepali text, the Constitution, the four 2017 codes (Criminal, Civil, Criminal Procedure, Civil Procedure) and 77 other Acts; in the official English translation, the Constitution and 223 Acts. Each act is one version, the Law Commission's current text. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; [`REPRODUCE.md`](REPRODUCE.md) lists every act with its version.
 
-Each Act is in a folder named after it and its years in the Gregorian and Bikram Sambat calendars (`civil-service-act/1993/2049/` is the Civil Service Act, 2049 (1993)); the Constitution is in [`constitution/constitution/`](constitution/constitution/) and the Labour Act, 2017 (2074) in [`labour-act/`](labour-act/). Schedules are kept together in one file per Act. `data/paths.json` maps each act id to its folder.
+Each Act is in `act/`, in a folder named after it under its Gregorian year (`act/1993/civil-service-act/` is the Civil Service Act, 2049 (1993)); the Constitution is in [`constitution/constitution/`](constitution/constitution/) and the Labour Act, 2017 (2074) in [`act/2017/labour-act/`](act/2017/labour-act/). Schedules are kept together in one file per Act. `data/paths.json` maps each act id to its folder.
 
 The Nepali texts (`संविधान/`, `संहिता/<name>/`, `ऐन/<B.S. year>/<act no.>-<name>/`) are the authoritative text; the English folders hold the Commission's official translation. The Commission's Nepali PDFs carry a broken Kalimati ToUnicode map, so each character was read from its glyph id with the Kalimati font's own cmap and GSUB tables, and passages typed in the legacy Preeti font through a key table checked glyph by glyph; no OCR. Checked against 400 Supreme Court decisions in Unicode (Nepal Kanoon Patrika) plus a hand review of unmatched words: above 99.5% of words read correctly. An act with any glyph that could not be read is held back.
 
@@ -21,9 +21,9 @@ The Nepali texts (`संविधान/`, `संहिता/<name>/`, `ऐ�
 
 | Question | Command |
 | --- | --- |
-| Every change to Section 43 (home leave) of the Labour Act | `git log -p --word-diff -- labour-act/sec-043.md` |
-| Which act wrote each line of Section 43? | `git blame labour-act/sec-043.md` |
-| Every version of the Labour Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- labour-act` |
+| Every change to Section 43 (home leave) of the Labour Act | `git log -p --word-diff --follow -- act/2017/labour-act/sec-043.md` |
+| Which act wrote each line of Section 43? | `git blame act/2017/labour-act/sec-043.md` |
+| Every version of the Labour Act, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- labour-act act/2017/labour-act` |
 | Section 43 as in force on 1 January 2020 | `python tools/on.py 2020-01-01 labour-act sec-043` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add nepal/national/acts
-python3 tools/law.py show 2026-01-01 nepal/national/acts/labour-act/sec-043.md
+python3 tools/law.py show 2026-01-01 nepal/national/acts/act/2017/labour-act/sec-043.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
